@@ -1,0 +1,10 @@
+.\output\debug\mbutils.o: FreeModbus\modbus\functions\mbutils.c
+.\output\debug\mbutils.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\debug\mbutils.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\debug\mbutils.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\debug\mbutils.o: .\FreeModbus\port\port.h
+.\output\debug\mbutils.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+.\output\debug\mbutils.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\output\debug\mbutils.o: .\FreeModbus\modbus\include\mb.h
+.\output\debug\mbutils.o: .\FreeModbus\modbus\include\mbport.h
+.\output\debug\mbutils.o: .\FreeModbus\modbus\include\mbproto.h

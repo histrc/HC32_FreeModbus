@@ -1,0 +1,5 @@
+--cpu Cortex-M4 --li -g --apcs=interwork --pd "__MICROLIB SETA 1"
+-ID:\Keil_v5\ARM\Pack\HDSC\HC32F460\1.0.12\Device\Include
+-ID:\Keil_v5\ARM\CMSIS\Include
+--pd "__UVISION_VERSION SETA 542"
+--list .\output\debug\gpio.lst --xref -o .\output\debug\gpio.o --depend .\output\debug\gpio.d "source\GPIO.S"

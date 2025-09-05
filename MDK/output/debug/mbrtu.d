@@ -1,0 +1,13 @@
+.\output\debug\mbrtu.o: FreeModbus\modbus\rtu\mbrtu.c
+.\output\debug\mbrtu.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\debug\mbrtu.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\debug\mbrtu.o: .\FreeModbus\port\port.h
+.\output\debug\mbrtu.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+.\output\debug\mbrtu.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\output\debug\mbrtu.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\debug\mbrtu.o: .\FreeModbus\modbus\include\mb.h
+.\output\debug\mbrtu.o: .\FreeModbus\modbus\include\mbport.h
+.\output\debug\mbrtu.o: .\FreeModbus\modbus\include\mbproto.h
+.\output\debug\mbrtu.o: FreeModbus\modbus\rtu\mbrtu.h
+.\output\debug\mbrtu.o: .\FreeModbus\modbus\include\mbframe.h
+.\output\debug\mbrtu.o: FreeModbus\modbus\rtu\mbcrc.h

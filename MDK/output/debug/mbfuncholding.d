@@ -1,0 +1,12 @@
+.\output\debug\mbfuncholding.o: FreeModbus\modbus\functions\mbfuncholding.c
+.\output\debug\mbfuncholding.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdlib.h
+.\output\debug\mbfuncholding.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\string.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\port\port.h
+.\output\debug\mbfuncholding.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\assert.h
+.\output\debug\mbfuncholding.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\inttypes.h
+.\output\debug\mbfuncholding.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\modbus\include\mb.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\modbus\include\mbport.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\modbus\include\mbproto.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\modbus\include\mbframe.h
+.\output\debug\mbfuncholding.o: .\FreeModbus\modbus\include\mbconfig.h
